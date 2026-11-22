@@ -58,6 +58,11 @@ Facilities in the School and other Departments are good for conducting lab, gree
 
 If you are interested in pursuing graduate work in my lab, please email a statement of your research interests and a CV/Resume that gives your educational background (GPA, relevant biology, math and statistics classes), related work/field/lab experience, publications if any, and GRE scores if available. I will get back to you as soon as I can.
 
+Other Masters' options: 
+
+[Erasmus Mundus Joint Master (Degree) in Tropical Biodiversity and Ecosystems](https://tropimundo.eu/)
+
+
 ### Funding
 
 #### YSE Three Cairns
