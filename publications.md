@@ -62,7 +62,8 @@ Woodbury, D.J.\*, Martin. M.P., Comita, L.S., Ediriweera, S., Jayawickrama,H., *
 
 Garcia de la Chica, A., van der Heide, G., Lois, N., Wood, D.B., **Queenborough, S.A.**, & Fernandez-Duque, E. 0000.  Disentangling the dynamics among climate, food availability, and reproduction in a pair-living, monogamous primate. *Proceedings of the Royal Society B.*.
 
-Wei Lin\*, Yonghua Zhang, & **Queenborough, S.A.**, Ming Ni, Qing He, Buhang Li, & Chengjin Chu. 0000. Ontogenetic shifts in sex ratios and underlying processes in a dioecious tree species. *Journal of Ecology*.
+Lin, Wei\*,; Zhang, Yonghua; **Queenborough, S.A.**; Ni, Ming; He, Qing; Li, Buhang; Chu, Chengjin; Wang, Youshi. 0000. Ontogenetic shifts in sex ratio and sex-specific life-history patterns in the dioecious subtropical tree *Diospyros morrisiana*. *Journal of Ecology*.
+
 
 
 <!--- #### Accepted--->
