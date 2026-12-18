@@ -42,6 +42,8 @@ Young, K.J.\*, Piotto, D., **Queenborough, S.A.**, & Ashton, M.S. 0000. Cacao ag
 
 #### in review
 
+Bird, G.M,\*\* **Queenborough, S.A.,** Herrera, J.F., Alvia, P., Valencia, R., & Metz, M.R. 0000. Sex ratio and size difference in the dioecious subcanopy tagua palm (*Phytelephas tenuicaulis*) in a lowland rain forest of Amazonian Ecuador. *American Journal of Botany*. 
+
 Serwaa, A.\*, Masozera, A., Vedder,A., Mulindahabi,F., Bachmann, G., Flores, M., **Queenborough, S.A.**, Ashton, M.S., Comita. L.S. 0000. From fernland to forest: evaluating recovery under assisted natural regeneration in a post-fire montane forest. *Restoration Ecology*.
 
 Spicer, M.E., ... **Queenborough, S.A.** 0000. Standardized methods for incorporating herbaceous plant surveys into existing global tree plot networks. *PLoS One*. 
@@ -239,7 +241,7 @@ Callinger, K.M.\*, Curtis, P.S., & **Queenborough, S.A.** 2013. Herbarium specim
 
 Cooke, I.R., Mattison, E.H., Audsley, E., Bailey, A., Freckleton, R.P., Graves, A.R., Morris, J., **Queenborough, S.A.**, Sanders, D.L., Sirawarden, G., Trawick, P., Watkinson, A.R., & Sutherland, W.J. 2013. Empirical test of an agricultural landscape model: the importance of farmer preference for risk-aversion and crop complexity. *SAGE Open*, **3**, 2158244013486491. [doi](http://dx.doi.org/10.1177/2158244013486491): 10.1177/2158244013486491  <span class="icon-unlock"> </span> \| <a href="../assets/pubs/2013-Cooke-SAGE.pdf"><span class="icon-download-alt"></span></a>
 
-Jimenez, A.G., Harper, J.M., **Queenborough, S.A.**, & Williams, J.B. 2013. Linkages between the life-history evolution of tropical and temperate birds and the resistance of cultured skin fibroblasts to oxidative and non-oxidative chemical injury. *Journal of Experimental Biology*, **216**, 1373--1380. [doi](http://dx.doi.org/10.1242/jeb.079889): 10.1242/​jeb.079889. \| <a href="../assets/pubs/2013-Jimenez-JEB.pdf"><span class="icon-download-alt"></span></a> 
+Jimenez, A.G., Harper, J.M., **Queenborough, S.A.**, & Williams, J.B. 2013. Linkages between the life-history evolution of tropical and temperate s and the resistance of cultured skin fibroblasts to oxidative and non-oxidative chemical injury. *Journal of Experimental Biology*, **216**, 1373--1380. [doi](http://dx.doi.org/10.1242/jeb.079889): 10.1242/​jeb.079889. \| <a href="../assets/pubs/2013-Jimenez-JEB.pdf"><span class="icon-download-alt"></span></a> 
 
 
 
